@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ДАШОК - Профиль</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="background-effects">
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="grid-overlay"></div>
+        <div class="cursor-glow" id="cursorGlow"></div>
+        <img src="sahok.jpg" alt="Sahok" class="floating-image" data-image="1">
+        <img src="sahok.jpg" alt="Sahok" class="floating-image" data-image="2">
+        <img src="sahok.jpg" alt="Sahok" class="floating-image" data-image="3">
+        <img src="sahok.jpg" alt="Sahok" class="floating-image" data-image="4">
+        <img src="sahok.jpg" alt="Sahok" class="floating-image" data-image="5">
+    </div>
+    <div class="container">
+        <header class="header">
+            <div class="logo">ДАШОК</div>
+            <nav class="nav">
+                <a href="#" class="nav-link active">Профиль</a>
+            </nav>
+        </header>
+
+        <main class="main-content">
+            <div class="profile-card">
+                <div class="profile-header">
+                    <div class="avatar-container">
+                        <div class="avatar">
+                            <img src="profile1.jpg" alt="Avatar" class="avatar-image">
+                        </div>
+                        <div class="status-indicator"></div>
+                    </div>
+                    <div class="profile-info">
+                        <h1 class="username">@daryayu_99</h1>
+                        <p class="user-id">ID: <span id="userId">69</span></p>
+                        <div class="badges">
+                            <span class="badge badge-danger">ШЛЮХА</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="profile-stats">
+                    <div class="stat-item">
+                        <div class="stat-label">КОЛ-ВО КЭКСОВ</div>
+                        <div class="stat-value" id="crimesCount">845</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-label">ХУЕВ ОТСОСАНО</div>
+                        <div class="stat-value" id="victimsCount">109</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-label">Рейтинг</div>
+                        <div class="stat-value" id="rating">1</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-label">Статус</div>
+                        <div class="stat-value status-active">В РАБОТЕ</div>
+                    </div>
+                </div>
+
+                <div class="profile-details">
+                    <div class="detail-section">
+                        <h3 class="section-title">Информация</h3>
+                        <div class="detail-grid">
+                            <div class="detail-item">
+                                <span class="detail-label">Возраст:</span>
+                                <span class="detail-value">15</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label">Локация:</span>
+                                <span class="detail-value">НОВОСИБИРСК</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label">Специализация:</span>
+                                <span class="detail-value">проституция</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label">Последняя активность:</span>
+                                <span class="detail-value" id="lastActivity">Сегодня</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="detail-section">
+                        <div class="onlyfans-container">
+                            <img src="onfyfans.png" alt="OnlyFans" class="onlyfans-image">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="warning-banner">
+                <span class="warning-icon">⚠</span>
+                <span class="warning-text">ВНИМАНИЕ: Данный профиль содержит вымышленную информацию. Все совпадения случайны.</span>
+            </div>
+        </main>
+
+        <footer class="footer">
+            <p>&copy; 2024 ДАШОК. Все права защищены.</p>
+        </footer>
+    </div>
+
+    <audio id="backgroundMusic" loop>
+        <source src="1100.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
